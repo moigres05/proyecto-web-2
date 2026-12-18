@@ -1,0 +1,57 @@
+<!doctype html>
+<!-- Alimentos para mascotas. Editá los textos de esta página aquí y los datos en data/config.js. -->
+<html lang="es-CR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Alimentos para mascotas | Centro de Alimentos Mendez</title>
+<meta name="description" content="Buscá por marca, mascota, gama y presentación. Consultá en Costa Rica por WhatsApp.">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_CR">
+<meta property="og:title" content="Alimentos para mascotas | Centro de Alimentos Mendez"><meta property="og:description" content="Buscá por marca, mascota, gama y presentación. Consultá en Costa Rica por WhatsApp.">
+<meta property="og:image" content="assets/img/portada.webp">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Alimentos para mascotas | Centro de Alimentos Mendez">
+<meta name="twitter:description" content="Buscá por marca, mascota, gama y presentación. Consultá en Costa Rica por WhatsApp."><meta name="twitter:image" content="assets/img/portada.webp">
+<!-- Inicio de metadatos de publicación. Los actualiza publicar.js. -->
+
+<script id="negocio" type="application/ld+json">{"@context":"https://schema.org","@type":"PetStore","name":"Centro de Alimentos Mendez","telephone":"+50660469991","address":{"@type":"PostalAddress","addressCountry":"CR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["https://schema.org/Monday","https://schema.org/Tuesday","https://schema.org/Wednesday","https://schema.org/Thursday","https://schema.org/Friday","https://schema.org/Saturday"],"opens":"08:00","closes":"12:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["https://schema.org/Monday","https://schema.org/Tuesday","https://schema.org/Wednesday","https://schema.org/Thursday","https://schema.org/Friday","https://schema.org/Saturday"],"opens":"13:00","closes":"17:00"}]}</script>
+<!-- Fin de metadatos de publicación -->
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="css/estilos.css">
+<script defer src="data/config.js"></script><script defer src="js/tienda.js"></script>
+</head><body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<!-- Inicio de barra de atención. Horario en config.js. -->
+<div class="barra"><div class="ancho"><a href="contacto.html"><b data-estado>Ver horario</b> <span data-horas></span></a><a data-tel href="tel:+50660469991">+506 6046 9991</a></div></div>
+<!-- Fin de barra de atención -->
+<!-- Inicio de navegación común -->
+<header class="ancho"><a class="logo" href="index.html"><img src="favicon.svg" width="47" height="47" alt=""><span><small>Centro de Alimentos</small>Mendez</span></a><nav id="menu" aria-label="Principal"><a  href="index.html">Inicio</a><a aria-current="page" href="catalogo.html">Alimentos</a><a  href="accesorios.html">Accesorios y premios</a><a  href="nosotros.html">Nosotros</a><a  href="contacto.html">Contacto</a></nav>
+<div class="acciones"><a href="lista.html" class="lista"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16l1 14H3zM8 9V6a4 4 0 0 1 8 0v3"/></svg> <span>Mi lista</span> <b id="contador">0</b></a>
+<a class="boton verde" data-chat href="https://wa.me/50660469991?text=Hola%2C%20quisiera%20consultar%20por%20alimento%20para%20mi%20mascota."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22z"/><path fill="currentColor" stroke="none" d="M8 6q-4 3 2 9t8 1l.1-1.5-3.4-1.6-1.5 1.6q-2.7-1.5-3.8-3.9L11 9 9.5 6z"/></svg>WhatsApp</a><button id="abrir" aria-expanded="false" aria-controls="menu" aria-label="Menú principal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button></div></header>
+<!-- Fin de navegación -->
+<main class="ancho" id="contenido"><noscript>Activá JavaScript para filtrar productos o llamanos al 6046-9991.</noscript>
+
+<!-- Inicio de inicio.  -->
+<section id="inicio" class=""><span class="ceja">Catálogo</span><h1>Alimentos para mascotas</h1><p>Buscá por marca, mascota, gama y presentación.</p><a class="texto" href="accesorios.html?familia=humedos">Ver latas y saquitos <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></section>
+<!-- Fin de inicio -->
+
+<!-- Inicio de catalogo. Las fichas y filtros usan data/config.js. -->
+<section id="catalogo" class="">
+<form id="filtros">
+<label>Buscar marca<input type="search" id="buscar" placeholder="Ej. Super Perro"></label>
+<label>Mascota<select id="mascota"><option value="">Todas</option></select></label>
+<label>Gama<select id="gama"><option value="">Todas</option></select></label>
+<label>Presentación<select id="formato"><option value="">Todas</option></select></label>
+<button type="reset" class="texto">Limpiar filtros</button></form>
+<p class="nota">Las presentaciones son opciones de consulta. Confirmá el peso, el precio y las existencias por WhatsApp.</p>
+<div id="resultado" role="status"></div><div class="grilla" id="productos"></div>
+<button class="boton verde" id="mas" hidden>Ver más alimentos</button></section>
+<!-- Fin de catalogo -->
+
+<!-- Inicio de extras. Categorías destacadas. -->
+<section id="extras" class=""><h2>Para pasear y consentir</h2><div class="tres"><a href="accesorios.html?familia=paseos"><img src="assets/img/collares.webp" alt="Perro con collar y correa" width="720" height="480" loading="lazy"><strong>Collares y correas <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></strong></a><a href="accesorios.html?familia=paseos"><img src="assets/img/pecheras.webp" alt="Perro con pechera" width="720" height="480" loading="lazy"><strong>Pecheras <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></strong></a><a href="accesorios.html?familia=treats"><img src="assets/img/treats-perros.webp" alt="Galletas en una bandeja" width="720" height="480" loading="lazy"><strong>Bocadillos <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></strong></a></div></section>
+<!-- Fin de extras -->
+
+</main>
+<!-- Inicio de pie. Mantené los enlaces en todas las páginas. -->
+<footer><div class="ancho"><a class="logo" href="index.html"><img src="favicon.svg" width="47" height="47" alt=""><span><small>Centro de Alimentos</small>Mendez</span></a><a href="marcas.html">Marcas</a><a href="preguntas.html">Preguntas frecuentes</a><a href="privacidad.html">Privacidad</a><a href="contacto.html">Horario y ubicación</a><span>Costa Rica</span></div></footer>
+<div class="flotante"><a class="boton verde" data-chat href="https://wa.me/50660469991?text=Hola%2C%20quisiera%20consultar%20por%20alimento%20para%20mi%20mascota."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a10 10 0 1 1 3 3L2 22z"/><path fill="currentColor" stroke="none" d="M8 6q-4 3 2 9t8 1l.1-1.5-3.4-1.6-1.5 1.6q-2.7-1.5-3.8-3.9L11 9 9.5 6z"/></svg><span class="oculto">Consultar por WhatsApp</span></a></div><div role="status" id="aviso"></div>
+<!-- Fin de pie -->
+</body></html>
